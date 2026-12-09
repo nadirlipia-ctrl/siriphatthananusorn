@@ -1,0 +1,65 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0f5b3f;--gd:#0a3f2c;--gl:#e8f3ee;--gold:#c9a227;--goldl:#f6edd0}
+*{box-sizing:border-box}
+body{margin:0;width:1600px;font-family:Sarabun,sans-serif;color:#1f2a24;background:#fff}
+header{background:linear-gradient(135deg,var(--gd),var(--g));color:#fff;padding:40px 60px 34px;border-bottom:8px solid var(--gold);display:flex;justify-content:space-between;align-items:flex-end}
+header h1{margin:0;font-size:68px;line-height:1.15;font-weight:800}
+header h1 span{color:var(--gold)}
+header p{margin:6px 0 0;font-size:30px;opacity:.95}
+header .ar{font-family:"Noto Naskh Arabic";color:var(--gold);font-size:34px;text-align:right}
+header .ar small{display:block;font-family:Sarabun;color:#fff;font-size:22px;opacity:.85}
+main{padding:40px 60px 20px}
+.roof{height:90px;background:var(--gd);clip-path:polygon(4% 100%,50% 0,96% 100%);margin:0 20px}
+.bld{border:6px solid var(--gd);border-top:0;background:#f7faf8;padding:10px}
+.floor{display:flex;gap:12px;padding:10px 0;border-bottom:3px dashed #b8cfc4}
+.floor:last-child{border-bottom:0}
+.flabel{width:230px;flex-shrink:0;background:var(--g);color:#fff;border-radius:12px;padding:12px 16px;display:flex;flex-direction:column;justify-content:center}
+.flabel b{font-size:36px;color:var(--gold);line-height:1.1}
+.flabel small{font-size:19px;line-height:1.3}
+.rms{flex:1;display:flex;gap:10px}
+.rms div{flex:2 1 0;border:3px solid var(--g);background:#fff;color:var(--gd);border-radius:12px;font-weight:700;font-size:22px;line-height:1.25;text-align:center;padding:10px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:118px}
+.rms div span{font-size:38px;line-height:1.1;margin-bottom:4px}
+.rms .rm-wide{flex-grow:3}
+.rms .rm-service{flex-grow:1;background:#f2f2f2;border-color:#b9bfbc;color:#5f6b65;font-size:18px}
+.rms .rm-special{background:var(--gl)}
+.rms .rm-entry{background:var(--goldl);border-color:var(--gold)}
+.rms .rm-dorm{background:#eef2fb;border-color:#4a6aa8;color:#2c4677}
+.ground{margin:0 -20px;height:54px;background:var(--goldl);border-radius:0 0 16px 16px;display:flex;align-items:center;justify-content:center;gap:40px;font-size:24px;font-weight:700;color:var(--gd)}
+.legend{display:flex;flex-wrap:wrap;gap:14px 34px;justify-content:center;margin:28px 0 6px;font-size:23px;color:#5f6b65}
+.legend i{display:inline-block;width:28px;height:28px;border-radius:7px;border:3px solid;vertical-align:-6px;margin-right:10px}
+.note{text-align:center;color:#b45309;font-size:20px;margin:6px 0 0}
+footer{margin-top:24px;background:var(--gd);color:#d6e5dd;padding:28px 60px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;font-size:25px;line-height:1.55}
+footer h3{margin:0 0 6px;color:var(--gold);font-size:28px}
+footer b{color:#fff}
+</style></head><body>
+<header>
+  <div><h1>แผนที่โรงเรียน <span>· อาคารเรียน 5 ชั้น</span></h1>
+  <p>ศูนย์การเรียนศิริพัฒนานุสรณ์ — เลิศล้ำวิชาการ สืบสานคุณธรรม นำสมัยด้วยอิสลาม</p></div>
+  <div class="ar">مدرسة سري فتنانوءصان</div>
+</header>
+<main>
+  <div class="roof"></div>
+  <div class="bld">
+<div class="floor"><div class="flabel"><b>ชั้น 5</b><small>หอพักนักเรียน</small></div><div class="rms"><div class="rm rm-wide rm-dorm"><span>🛏️</span>หอพักชาย</div><div class="rm rm-wide rm-dorm"><span>🛏️</span>หอพักหญิง</div><div class="rm rm-service"><span>🚻</span>ห้องน้ำ</div><div class="rm rm-service"><span>🪜</span>บันได</div></div></div>
+<div class="floor"><div class="flabel"><b>ชั้น 4</b><small>ห้องเรียน ม.ปลาย<br>ห้องละหมาด</small></div><div class="rms"><div class="rm"><span>📘</span>ห้องเรียน ม.4</div><div class="rm"><span>📘</span>ห้องเรียน ม.5</div><div class="rm"><span>📘</span>ห้องเรียน ม.6</div><div class="rm rm-special"><span>🕌</span>ห้องละหมาด</div><div class="rm rm-service"><span>🚻</span>ห้องน้ำ</div><div class="rm rm-service"><span>🪜</span>บันได</div></div></div>
+<div class="floor"><div class="flabel"><b>ชั้น 3</b><small>ห้องเรียน ม.ต้น<br>ห้องสมุด</small></div><div class="rms"><div class="rm"><span>📗</span>ห้องเรียน ม.1</div><div class="rm"><span>📗</span>ห้องเรียน ม.2</div><div class="rm"><span>📗</span>ห้องเรียน ม.3</div><div class="rm rm-special"><span>📚</span>ห้องสมุด</div><div class="rm rm-service"><span>🚻</span>ห้องน้ำ</div><div class="rm rm-service"><span>🪜</span>บันได</div></div></div>
+<div class="floor"><div class="flabel"><b>ชั้น 2</b><small>ห้องปฏิบัติการ<br>ห้องพักครู</small></div><div class="rms"><div class="rm rm-special"><span>💻</span>ห้องคอมพิวเตอร์</div><div class="rm rm-special"><span>🔬</span>ห้องวิทยาศาสตร์</div><div class="rm"><span>👤</span>ห้องผู้อำนวยการ</div><div class="rm"><span>👩‍🏫</span>ห้องพักครู</div><div class="rm rm-service"><span>🚻</span>ห้องน้ำ</div><div class="rm rm-service"><span>🪜</span>บันได</div></div></div>
+<div class="floor"><div class="flabel"><b>ชั้น 1</b><small>ทางเข้า<br>ห้องโถง<br>ธุรการ</small></div><div class="rms"><div class="rm rm-entry"><span>🚪</span>ทางเข้าหลัก</div><div class="rm rm-wide rm-special"><span>🎤</span>ห้องโถงอเนกประสงค์</div><div class="rm"><span>📝</span>ห้องธุรการ<br>รับสมัคร</div><div class="rm rm-wide"><span>🍳</span>ห้องฝึกทำอาหาร<br>โรงอาหาร</div><div class="rm rm-service"><span>🚻</span>ห้องน้ำ</div><div class="rm rm-service"><span>🪜</span>บันได</div></div></div>
+  </div>
+  <div class="ground">🌳 ลานหน้าอาคาร 🌳 &nbsp;·&nbsp; ⬆ ทางเข้าโรงเรียน</div>
+  <div class="legend">
+    <span><i style="background:#fff;border-color:#0f5b3f"></i>ห้องเรียน / ห้องทั่วไป</span>
+    <span><i style="background:#e8f3ee;border-color:#0f5b3f"></i>ห้องพิเศษ</span>
+    <span><i style="background:#f6edd0;border-color:#c9a227"></i>ทางเข้า</span>
+    <span><i style="background:#eef2fb;border-color:#4a6aa8"></i>หอพัก</span>
+    <span><i style="background:#f2f2f2;border-color:#b9bfbc"></i>ห้องน้ำ / บันได</span>
+  </div>
+  <p class="note">* แผนผังตัวอย่าง ตำแหน่งห้องจริงอาจแตกต่าง</p>
+</main>
+<footer>
+  <div><h3>📍 ที่อยู่</h3>111/1 กรุงเทพกรีฑา 7 แยก 1 แขวงหัวหมาก<br>เขตบางกะปิ กรุงเทพฯ 10240</div>
+  <div><h3>📞 ติดต่อ</h3><b>โทร</b> 096 237 7030<br><b>LINE</b> @siripn · <b>Facebook</b> ศิริพัฒนานุสรณ์</div>
+</footer>
+</body></html>
