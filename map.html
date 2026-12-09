@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="th"><!-- InstanceBegin template="/Templates/main.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>แผนที่โรงเรียน | ศูนย์การเรียนศิริพัฒนานุสรณ์</title>
+<!-- InstanceEndEditable -->
+<meta name="description" content="ศูนย์การเรียนศิริพัฒนานุสรณ์ เลิศล้ำวิชาการ สืบสานคุณธรรม นำสมัยด้วยอิสลาม">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&family=Noto+Naskh+Arabic:wght@600&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+</head>
+
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="ตราศูนย์การเรียนศิริพัฒนานุสรณ์" class="brand-logo" onerror="this.style.display='none'">
+      <span class="brand-text">
+        <strong>ศูนย์การเรียนศิริพัฒนานุสรณ์</strong>
+        <small lang="ar" dir="rtl">مدرسة سري فتنانوءصان</small>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+    <nav class="site-nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+      <a href="curriculum.html">หลักสูตร</a>
+      <a href="admission.html">รับสมัคร</a>
+      <a href="map.html">แผนที่</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- InstanceBeginEditable name="content" -->
+<section class="page-banner">
+  <div class="container">
+    <h1>แผนที่โรงเรียน</h1>
+    <p>แผนผังภายในอาคารเรียน และวิธีเดินทางมาโรงเรียน</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">แผนผังอาคารเรียน 5 ชั้น</h2>
+    <!-- แก้ไข: นี่คือแผนผังตัวอย่าง เปลี่ยนชื่อห้องได้ที่ปุ่ม class="room" แต่ละชั้นด้านล่าง
+         data-desc = คำอธิบายห้อง, data-img = รูปห้อง (ไม่ใส่ก็ได้) -->
+    <p class="note center">* แผนผังนี้เป็นตัวอย่าง ตำแหน่งห้องจริงอาจแตกต่าง</p>
+    <div class="campus">
+      <div class="building" aria-label="เลือกชั้น">
+        <div class="building-roof"></div>
+        <button type="button" class="floor-btn" data-floor="5"><b>ชั้น 5</b><span>หอพักนักเรียน</span></button>
+        <button type="button" class="floor-btn" data-floor="4"><b>ชั้น 4</b><span>ห้องเรียน ม.ปลาย / ห้องละหมาด</span></button>
+        <button type="button" class="floor-btn" data-floor="3"><b>ชั้น 3</b><span>ห้องเรียน ม.ต้น / ห้องสมุด</span></button>
+        <button type="button" class="floor-btn" data-floor="2"><b>ชั้น 2</b><span>ห้องปฏิบัติการ / ห้องพักครู</span></button>
+        <button type="button" class="floor-btn active" data-floor="1"><b>ชั้น 1</b><span>ทางเข้า / ห้องโถง / ธุรการ</span></button>
+        <div class="building-ground">🌳 ลานหน้าอาคาร 🌳</div>
+      </div>
+      <div class="floor-panel">
+      <div class="floor-plan" data-floor="5" hidden>
+        <h3>ชั้น 5 — หอพักนักเรียน</h3>
+        <div class="rooms">
+          <button type="button" class="room room-wide room-dorm" data-desc="หอพักนักเรียนชาย มีครูดูแลใกล้ชิด"><span class="room-icon">🛏️</span>หอพักชาย</button>
+          <button type="button" class="room room-wide room-dorm" data-desc="หอพักนักเรียนหญิง แยกโซนชัดเจน"><span class="room-icon">🛏️</span>หอพักหญิง</button>
+          <button type="button" class="room room-service" data-desc="ห้องน้ำและที่อาบน้ำ"><span class="room-icon">🚻</span>ห้องน้ำ</button>
+          <button type="button" class="room room-service" data-desc="บันไดขึ้น-ลง"><span class="room-icon">🪜</span>บันได</button>
+        </div>
+      </div>
+      <div class="floor-plan" data-floor="4" hidden>
+        <h3>ชั้น 4 — ห้องเรียน ม.ปลาย / ห้องละหมาด</h3>
+        <div class="rooms">
+          <button type="button" class="room" data-desc="ห้องเรียนชั้นมัธยมศึกษาปีที่ 4" data-img="images/classroom.jpg"><span class="room-icon">📘</span>ห้องเรียน ม.4</button>
+          <button type="button" class="room" data-desc="ห้องเรียนชั้นมัธยมศึกษาปีที่ 5" data-img="images/classroom.jpg"><span class="room-icon">📘</span>ห้องเรียน ม.5</button>
+          <button type="button" class="room" data-desc="ห้องเรียนชั้นมัธยมศึกษาปีที่ 6" data-img="images/classroom-board.jpg"><span class="room-icon">📘</span>ห้องเรียน ม.6</button>
+          <button type="button" class="room room-special" data-desc="ห้องละหมาดสำหรับนักเรียนและบุคลากร"><span class="room-icon">🕌</span>ห้องละหมาด</button>
+          <button type="button" class="room room-service" data-desc="ห้องน้ำ"><span class="room-icon">🚻</span>ห้องน้ำ</button>
+          <button type="button" class="room room-service" data-desc="บันไดขึ้น-ลง"><span class="room-icon">🪜</span>บันได</button>
+        </div>
+      </div>
+      <div class="floor-plan" data-floor="3" hidden>
+        <h3>ชั้น 3 — ห้องเรียน ม.ต้น / ห้องสมุด</h3>
+        <div class="rooms">
+          <button type="button" class="room" data-desc="ห้องเรียนชั้นมัธยมศึกษาปีที่ 1" data-img="images/classroom.jpg"><span class="room-icon">📗</span>ห้องเรียน ม.1</button>
+          <button type="button" class="room" data-desc="ห้องเรียนชั้นมัธยมศึกษาปีที่ 2" data-img="images/classroom-board.jpg"><span class="room-icon">📗</span>ห้องเรียน ม.2</button>
+          <button type="button" class="room" data-desc="ห้องเรียนชั้นมัธยมศึกษาปีที่ 3" data-img="images/classroom.jpg"><span class="room-icon">📗</span>ห้องเรียน ม.3</button>
+          <button type="button" class="room room-special" data-desc="ห้องสมุดและมุมอ่านหนังสือ"><span class="room-icon">📚</span>ห้องสมุด</button>
+          <button type="button" class="room room-service" data-desc="ห้องน้ำ"><span class="room-icon">🚻</span>ห้องน้ำ</button>
+          <button type="button" class="room room-service" data-desc="บันไดขึ้น-ลง"><span class="room-icon">🪜</span>บันได</button>
+        </div>
+      </div>
+      <div class="floor-plan" data-floor="2" hidden>
+        <h3>ชั้น 2 — ห้องปฏิบัติการ / ห้องพักครู</h3>
+        <div class="rooms">
+          <button type="button" class="room room-special" data-desc="ห้องคอมพิวเตอร์สำหรับการเรียนการสอน" data-img="images/computer-room.jpg"><span class="room-icon">💻</span>ห้องคอมพิวเตอร์</button>
+          <button type="button" class="room room-special" data-desc="ห้องปฏิบัติการวิทยาศาสตร์" data-img="images/science-room.jpg"><span class="room-icon">🔬</span>ห้องวิทยาศาสตร์</button>
+          <button type="button" class="room" data-desc="ห้องผู้อำนวยการ"><span class="room-icon">👤</span>ห้องผู้อำนวยการ</button>
+          <button type="button" class="room" data-desc="ห้องพักครูและห้องประชุมเล็ก"><span class="room-icon">👩‍🏫</span>ห้องพักครู</button>
+          <button type="button" class="room room-service" data-desc="ห้องน้ำ"><span class="room-icon">🚻</span>ห้องน้ำ</button>
+          <button type="button" class="room room-service" data-desc="บันไดขึ้น-ลง"><span class="room-icon">🪜</span>บันได</button>
+        </div>
+      </div>
+      <div class="floor-plan" data-floor="1">
+        <h3>ชั้น 1 — ทางเข้า / ห้องโถง / ธุรการ</h3>
+        <div class="rooms">
+          <button type="button" class="room room-entry" data-desc="ทางเข้าโรงเรียน ติดต่อประชาสัมพันธ์ได้ที่นี่" data-img="images/entrance.jpg"><span class="room-icon">🚪</span>ทางเข้าหลัก</button>
+          <button type="button" class="room room-wide room-special" data-desc="ห้องโถงพร้อมเวที ใช้จัดกิจกรรมและประชุมผู้ปกครอง" data-img="images/hall.jpg"><span class="room-icon">🎤</span>ห้องโถงอเนกประสงค์</button>
+          <button type="button" class="room" data-desc="ติดต่อสอบถาม รับสมัครนักเรียน และชำระค่าธรรมเนียม"><span class="room-icon">📝</span>ห้องธุรการ / รับสมัคร</button>
+          <button type="button" class="room room-wide" data-desc="ห้องฝึกทักษะการทำอาหารและที่รับประทานอาหาร"><span class="room-icon">🍳</span>ห้องฝึกทำอาหาร / โรงอาหาร</button>
+          <button type="button" class="room room-service" data-desc="ห้องน้ำ"><span class="room-icon">🚻</span>ห้องน้ำ</button>
+          <button type="button" class="room room-service" data-desc="บันไดขึ้น-ลง"><span class="room-icon">🪜</span>บันได</button>
+        </div>
+      </div>
+        <div class="room-info" aria-live="polite">
+          <img alt="" hidden>
+          <div>
+            <h4>คลิกที่ห้องเพื่อดูรายละเอียด</h4>
+            <p class="muted">เลือกชั้นทางซ้าย แล้วคลิกห้องที่ต้องการ</p>
+          </div>
+        </div>
+        <ul class="map-legend">
+          <li><i class="lg-room"></i>ห้องเรียน / ห้องทั่วไป</li>
+          <li><i class="lg-special"></i>ห้องพิเศษ</li>
+          <li><i class="lg-entry"></i>ทางเข้า</li>
+          <li><i class="lg-dorm"></i>หอพัก</li>
+          <li><i class="lg-service"></i>ห้องน้ำ / บันได</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="directions">
+  <div class="container">
+    <h2 class="section-title">การเดินทางมาโรงเรียน</h2>
+    <div class="map map-large">
+      <iframe title="แผนที่ตำแหน่งโรงเรียน" loading="lazy" src="https://www.google.com/maps?q=13.750312,100.650698&amp;z=16&amp;output=embed"></iframe>
+    </div>
+    <div class="cards cards-3 directions">
+      <div class="card">
+        <div class="card-icon">📍</div>
+        <h3>ที่อยู่</h3>
+        <p>111/1 กรุงเทพกรีฑา 7 แยก 1<br>แขวงหัวหมาก เขตบางกะปิ<br>กรุงเทพฯ 10240</p>
+        <a class="btn btn-green" href="https://maps.app.goo.gl/z7pvrU1tF9ydqQnP8" target="_blank" rel="noopener">นำทางด้วย Google Maps</a>
+      </div>
+      <div class="card card-accent">
+        <div class="card-icon">🚗</div>
+        <h3>รถยนต์ส่วนตัว</h3>
+        <p>ใช้ถนนกรุงเทพกรีฑา เลี้ยวเข้าซอยกรุงเทพกรีฑา 7 แล้วเข้าแยก 1</p>
+        <!-- แก้ไข: ใส่จุดสังเกตและที่จอดรถ -->
+        <p class="note">[ใส่จุดสังเกตระหว่างทาง และข้อมูลที่จอดรถ]</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚌</div>
+        <h3>รถสาธารณะ</h3>
+        <!-- แก้ไข: ใส่สายรถเมล์ / รถไฟฟ้าสถานีใกล้เคียง / วินมอเตอร์ไซค์ -->
+        <p class="note">[ใส่สายรถเมล์ สถานีรถไฟฟ้าใกล้เคียง และวิธีต่อรถ]</p>
+        <p>หลงทางโทร <a href="tel:0962377030">096 237 7030</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+// แผนผังอาคาร: เลือกชั้น + ดูรายละเอียดห้อง
+(function () {
+  var btns = document.querySelectorAll('.floor-btn');
+  var plans = document.querySelectorAll('.floor-plan');
+  var info = document.querySelector('.room-info');
+  var img = info.querySelector('img');
+  var title = info.querySelector('h4');
+  var desc = info.querySelector('p');
+  function reset() {
+    img.hidden = true;
+    title.textContent = 'คลิกที่ห้องเพื่อดูรายละเอียด';
+    desc.textContent = 'เลือกชั้นทางซ้าย แล้วคลิกห้องที่ต้องการ';
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      btns.forEach(function (x) { x.classList.toggle('active', x === b); });
+      plans.forEach(function (p) { p.hidden = p.dataset.floor !== b.dataset.floor; });
+      document.querySelectorAll('.room.active').forEach(function (r) { r.classList.remove('active'); });
+      reset();
+    });
+  });
+  document.querySelectorAll('.room').forEach(function (r) {
+    r.addEventListener('click', function () {
+      document.querySelectorAll('.room.active').forEach(function (x) { x.classList.remove('active'); });
+      r.classList.add('active');
+      var floor = r.closest('.floor-plan').dataset.floor;
+      var name = r.lastChild.textContent.trim();
+      title.textContent = name + ' (ชั้น ' + floor + ')';
+      desc.textContent = r.dataset.desc || '';
+      if (r.dataset.img) { img.src = r.dataset.img; img.alt = name; img.hidden = false; }
+      else { img.hidden = true; }
+    });
+  });
+})();
+</script>
+<!-- InstanceEndEditable -->
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>ศูนย์การเรียนศิริพัฒนานุสรณ์</h3>
+      <p class="motto">เลิศล้ำวิชาการ สืบสานคุณธรรม นำสมัยด้วยอิสลาม</p>
+      <p>เครือข่ายธุรกิจจากหลากหลายอาชีพ<br>เชื่อมนักเรียนสู่โลกการทำงานจริง</p>
+    </div>
+    <div>
+      <h3>ที่อยู่</h3>
+      <p>111/1 กรุงเทพกรีฑา 7 แยก 1<br>แขวงหัวหมาก เขตบางกะปิ<br>กรุงเทพฯ 10240</p>
+    </div>
+    <div>
+      <h3>ติดต่อ</h3>
+      <p>โทร <a href="tel:0962377030">096 237 7030</a><br>
+      LINE <a href="https://line.me/R/ti/p/@siripn" target="_blank" rel="noopener">@siripn</a><br>
+      Facebook: ศิริพัฒนานุสรณ์</p>
+    </div>
+  </div>
+  <p class="copyright">© <span class="year">2026</span> ศูนย์การเรียนศิริพัฒนานุสรณ์</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+<!-- InstanceEnd --></html>

@@ -138,6 +138,74 @@ h1, h2, h3 { line-height: 1.3; margin: 0 0 .6em; }
 .cta-box a:not(.btn) { color: var(--gold); font-weight: 700; }
 .map iframe { width: 100%; height: 340px; border: 0; border-radius: var(--radius); }
 
+/* ----- แผนที่โรงเรียน (map.html) ----- */
+.campus { display: grid; grid-template-columns: 280px 1fr; gap: 32px; align-items: start; }
+.building { display: flex; flex-direction: column; gap: 4px; }
+.building-roof {
+  height: 34px; background: var(--green-dark);
+  clip-path: polygon(8% 100%, 50% 0, 92% 100%);
+}
+.floor-btn {
+  display: flex; align-items: center; gap: 12px; text-align: left;
+  font: inherit; cursor: pointer; padding: 12px 16px;
+  background: var(--white); border: 2px solid var(--green); border-radius: 8px;
+  color: var(--text); transition: background .15s, color .15s;
+}
+.floor-btn b { color: var(--green-dark); white-space: nowrap; }
+.floor-btn span { font-size: .85rem; color: var(--muted); line-height: 1.3; }
+.floor-btn:hover { background: var(--green-light); }
+.floor-btn.active { background: var(--green); }
+.floor-btn.active b { color: var(--gold); }
+.floor-btn.active span { color: var(--white); }
+.building-ground {
+  margin-top: 4px; padding: 8px; text-align: center; font-size: .9rem; font-weight: 600;
+  background: var(--gold-light); border-radius: 8px; color: var(--green-dark);
+}
+.floor-panel h3 { color: var(--green-dark); }
+.rooms {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+  padding: 14px; border: 3px solid var(--green-dark); border-radius: var(--radius);
+  background: #f7faf8;
+}
+.room {
+  font: inherit; font-weight: 600; font-size: .95rem; cursor: pointer;
+  min-height: 92px; padding: 10px; border-radius: 10px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center;
+  background: var(--white); border: 2px solid var(--green); color: var(--green-dark);
+  transition: transform .15s, box-shadow .15s;
+}
+.room:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.room.active { outline: 3px solid var(--gold); outline-offset: 2px; }
+.room-icon { font-size: 1.6rem; line-height: 1; }
+.room-wide { grid-column: span 2; }
+.room-special { background: var(--green-light); }
+.room-entry { background: var(--gold-light); border-color: var(--gold); }
+.room-dorm { background: #eef2fb; border-color: #4a6aa8; color: #2c4677; }
+.room-service { background: #f2f2f2; border-color: #b9bfbc; color: var(--muted); min-height: 70px; font-size: .85rem; }
+.room-info {
+  display: flex; gap: 18px; align-items: center; margin-top: 18px; padding: 16px;
+  background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); border-left: 5px solid var(--gold);
+}
+.room-info img { width: 200px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; flex-shrink: 0; }
+.room-info h4 { margin: 0 0 4px; font-size: 1.15rem; color: var(--green-dark); }
+.room-info p { margin: 0; }
+.map-legend { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .9rem; color: var(--muted); }
+.map-legend i { display: inline-block; width: 16px; height: 16px; border-radius: 4px; vertical-align: -3px; margin-right: 6px; border: 2px solid; }
+.lg-room { background: var(--white); border-color: var(--green) !important; }
+.lg-special { background: var(--green-light); border-color: var(--green) !important; }
+.lg-entry { background: var(--gold-light); border-color: var(--gold) !important; }
+.lg-dorm { background: #eef2fb; border-color: #4a6aa8 !important; }
+.lg-service { background: #f2f2f2; border-color: #b9bfbc !important; }
+.map-large iframe { height: 420px; box-shadow: var(--shadow); }
+.directions { margin-top: 28px; }
+@media (max-width: 860px) {
+  .campus { grid-template-columns: 1fr; }
+  .rooms { grid-template-columns: repeat(2, 1fr); }
+  .room-info { flex-direction: column; align-items: stretch; }
+  .room-info img { width: 100%; }
+  .map-large iframe { height: 320px; }
+}
+
 /* ----- Footer ----- */
 .site-footer { background: var(--green-dark); color: #d6e5dd; padding: 50px 0 20px; }
 .site-footer h3 { color: var(--gold); font-size: 1.1rem; }
