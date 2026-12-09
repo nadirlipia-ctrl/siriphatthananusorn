@@ -1,114 +1,93 @@
 <!doctype html><html lang="th"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--g:#0f5b3f;--gd:#0a3f2c;--gl:#e8f3ee;--gold:#c9a227;--goldl:#f6edd0}
 *{box-sizing:border-box}
-body{margin:0;width:1600px;font-family:Sarabun,sans-serif;color:#1f2a24;background:#fff}
-header{background:linear-gradient(135deg,var(--gd),var(--g));color:#fff;padding:36px 60px 30px;border-bottom:8px solid var(--gold);display:flex;justify-content:space-between;align-items:flex-end}
-header h1{margin:0;font-size:66px;line-height:1.15;font-weight:800}
-header h1 span{color:var(--gold)}
-header p{margin:6px 0 0;font-size:29px;opacity:.95}
-header .ar{font-family:"Noto Naskh Arabic";color:var(--gold);font-size:34px}
-.map{display:block;border-bottom:6px solid var(--gold)}
+body{margin:0;width:1500px;font-family:Sarabun,sans-serif;color:#1f2a24;background:#fff}
+header{background:#0f5b3f;color:#fff;padding:40px 56px 34px;border-bottom:10px solid #c9a227;text-align:center}
+header .ar{font-family:"Noto Naskh Arabic";color:#c9a227;font-size:30px}
+header h1{margin:4px 0 0;font-size:70px;font-weight:800;line-height:1.15}
+header p{margin:8px 0 0;font-size:30px;color:#f6edd0}
 .map svg{display:block}
-.info{display:grid;grid-template-columns:1.55fr 1fr 300px;gap:28px;padding:36px 50px 30px}
-.card{background:#fff;border-radius:18px;box-shadow:0 6px 20px rgba(15,91,63,.13);padding:26px 30px;border-top:7px solid var(--g)}
-.card h2{margin:0 0 14px;font-size:32px;color:var(--gd)}
-ol{list-style:none;margin:0;padding:0}
-ol li{display:flex;gap:16px;align-items:flex-start;font-size:24px;line-height:1.45;margin-bottom:14px}
-ol li b.n{flex:0 0 44px;height:44px;border-radius:50%;background:var(--gold);color:var(--gd);font-size:25px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:-2px}
-ol li small{display:block;color:#5f6b65;font-size:20px}
-.tr p{font-size:23px;line-height:1.5;margin:0 0 14px}
-.tr .ic{font-size:28px;margin-right:6px}
-.tr small{color:#5f6b65;font-size:19px}
-.qr{text-align:center;border-top-color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center}
-.qr svg{display:block}
-.qr p{margin:10px 0 0;font-size:22px;font-weight:700;color:var(--gd);line-height:1.35}
-footer{background:var(--gd);color:#d6e5dd;padding:22px 60px;display:flex;justify-content:space-between;font-size:25px}
-footer b{color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:34px 48px 10px}
+.st{background:#f4f6f2;border-radius:20px;padding:22px 24px;border-left:8px solid #c9a227}
+.st b.n{display:inline-flex;width:46px;height:46px;border-radius:50%;background:#c9a227;color:#0a3f2c;font-size:26px;font-weight:800;align-items:center;justify-content:center;margin-bottom:8px}
+.st p{margin:0;font-size:25px;line-height:1.45}
+.st small{display:block;color:#5f6b65;font-size:21px;margin-top:4px}
+.bottom{display:flex;gap:34px;align-items:center;padding:26px 56px 40px}
+.bottom .qr{flex:0 0 auto;padding:14px;border:4px solid #0f5b3f;border-radius:18px}
+.bottom .qr svg{display:block}
+.bottom h2{margin:0 0 10px;font-size:36px;color:#0a3f2c}
+.bottom p{margin:0 0 8px;font-size:27px;line-height:1.5}
+.bottom .scan{display:inline-block;margin-top:8px;background:#0f5b3f;color:#fff;padding:8px 22px;border-radius:999px;font-weight:700;font-size:24px}
 </style></head><body>
-<header>
-  <div><h1>แผนที่การเดินทาง <span>ฉบับย่อ</span></h1>
-  <p>ศูนย์การเรียนศิริพัฒนานุสรณ์ · ถนนกรุงเทพกรีฑา แขวงหัวหมาก เขตบางกะปิ</p></div>
-  <div class="ar">مدرسة سري فتنانوءصان</div>
-</header>
-<div class="map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="100%" font-family="Sarabun">
-<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e3e8e3" stroke-width="1"/></pattern></defs>
-<rect width="1600" height="1100" fill="#f1f4ef"/><rect width="1600" height="1100" fill="url(#g)"/>
-<path d="M40,60 C45,260 70,430 150,560 C230,680 360,700 520,700 L1660,690" fill="none" stroke="#8fc9e6" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M40,60 C45,260 70,430 150,560 C230,680 360,700 520,700 L1660,690" fill="none" stroke="#b8def0" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M430,450 L470,560 L500,700 L520,850" fill="none" stroke="#b5bcb8" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1200,250 L640,195" fill="none" stroke="#b5bcb8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1200,960 L1200,80" fill="none" stroke="#9aa39e" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M430,378 L430,450 L412,450" fill="none" stroke="#9aa39e" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1200,470 L820,425 L430,378" fill="none" stroke="#9aa39e" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M430,450 L470,560 L500,700 L520,850" fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1200,250 L640,195" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1200,960 L1200,80" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M430,378 L430,450 L412,450" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1200,470 L820,425 L430,378" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1230,972 C1380,990 1480,1040 1660,1100" fill="none" stroke="#b9b39c" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-40,560 L380,800 Q470,860 600,880 L1200,960 C1350,980 1450,860 1660,780" fill="none" stroke="#c9a227" stroke-width="92" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1230,972 C1380,990 1480,1040 1660,1100" fill="none" stroke="#ffffff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-40,560 L380,800 Q470,860 600,880 L1200,960 C1350,980 1450,860 1660,780" fill="none" stroke="#fff3c4" stroke-width="84" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M0,590 L380,800 Q470,860 600,880 L1150,953" fill="none" stroke="#c9a227" stroke-width="3" stroke-dasharray="26 22"/>
-<text x="860" y="712" transform="rotate(0 860 712)" font-size="22" font-weight="700" fill="#3f7fa8" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">คลองลำสาลี</text>
-<text x="108" y="330" transform="rotate(82 108 330)" font-size="22" font-weight="700" fill="#3f7fa8" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">คลองหัวหมาก</text>
-<rect x="1000" y="300" width="180" height="120" rx="14" fill="#fdf1e3" stroke="#e0a458" stroke-width="3"/>
-<text x="1090.0" y="360.0" font-size="30" font-weight="800" fill="#8a4b0f" text-anchor="middle" dominant-baseline="middle">🛒 ตลาด</text>
-<rect x="170" y="200" width="242" height="300" rx="22" fill="#e8f3ee" stroke="#0f5b3f" stroke-width="5"/>
-<g transform="translate(291,330)"><path d="M0,0 C-12,-26 -38,-42 -38,-74 A38,38 0 1 1 38,-74 C38,-42 12,-26 0,0Z" fill="#c0392b" stroke="#fff" stroke-width="5"/><circle cy="-74" r="22" fill="#fff"/><text y="-71" font-size="28" text-anchor="middle" dominant-baseline="middle">🏫</text></g>
-<text x="291" y="385" font-size="25" font-weight="800" fill="#0a3f2c" text-anchor="middle">ศูนย์การเรียน</text><text x="291" y="419" font-size="25" font-weight="800" fill="#0a3f2c" text-anchor="middle">ศิริพัฒนานุสรณ์</text><text x="291" y="458" font-size="19" fill="#0f5b3f" text-anchor="middle">111/1</text>
-<rect x="250" y="508" width="208" height="72" rx="14" fill="#eef2fb" stroke="#4a6aa8" stroke-width="3"/>
-<text x="354.0" y="531.0" font-size="21" font-weight="800" fill="#2c4677" text-anchor="middle" dominant-baseline="middle">🏫 โรงเรียนกันซุล</text>
-<text x="354.0" y="562.0" font-size="18" fill="#2c4677" text-anchor="middle" dominant-baseline="middle">ศูนย์พัฒนาเด็กก่อนวัยเรียน</text>
-<path d="M40,606 L380,800 Q470,860 600,880 L1200,960 L1200,470 L820,425 L430,378 L430,450 L420,450" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
-<path d="M40,606 L380,800 Q470,860 600,880 L1200,960 L1200,470 L820,425 L430,378 L430,450 L420,450" fill="none" stroke="#0f8a5a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(160,664) rotate(35)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(300,750) rotate(35)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(760,901) rotate(7.6)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(960,928) rotate(7.6)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(1110,948) rotate(7.6)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(1200,820) rotate(-90)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(1200,640) rotate(-90)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(1050,452) rotate(186.8)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(800,422) rotate(186.9)"/>
-<path d="M-8,-9 L6,0 L-8,9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(600,398) rotate(186.9)"/>
-<text x="205" y="640" transform="rotate(35 205 640)" font-size="36" font-weight="800" fill="#6b5410" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ถ.กรุงเทพกรีฑา</text>
-<text x="880" y="965" transform="rotate(7.6 880 965)" font-size="34" font-weight="800" fill="#6b5410" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ถ.กรุงเทพกรีฑา</text>
-<text x="250" y="800" transform="rotate(35 250 800)" font-size="22" font-weight="700" fill="#5f6b65" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">↖ มาจากแยกศรีนครินทร์ / สถานีศรีกรีฑา</text>
-<text x="1420" y="825" transform="rotate(-25 1420 825)" font-size="26" font-weight="800" fill="#6b5410" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ถ.ศรีนครินทร์-ร่มเกล้า</text>
-<text x="1440" y="1035" transform="rotate(17 1440 1035)" font-size="24" font-weight="800" fill="#5f6b65" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ถ.กรุงเทพกรีฑา ➜ เดอะพาร์ค</text>
-<text x="1255" y="190" transform="rotate(90 1255 190)" font-size="30" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ซอยกรุงเทพกรีฑา 7</text>
-<text x="780" y="380" transform="rotate(6.7 780 380)" font-size="32" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ซอยกรุงเทพกรีฑา 7 แยก 1</text>
-<text x="920" y="192" transform="rotate(5.7 920 192)" font-size="22" font-weight="700" fill="#5f6b65" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ซ.กรุงเทพกรีฑา 7 แยก 1-2</text>
-<g transform="translate(1080,1000)"><circle r="20" fill="#fff" stroke="#5f6b65" stroke-width="3"/><text y="1" font-size="20" text-anchor="middle" dominant-baseline="middle">⛽</text></g>
-<text x="1080" y="1045" transform="rotate(0 1080 1045)" font-size="22" font-weight="800" fill="#3d4a43" text-anchor="middle" dominant-baseline="middle" stroke="#f1f4ef" stroke-width="8" paint-order="stroke" stroke-linejoin="round">ปั๊ม PTT</text>
-<circle cx="48" cy="530" r="27" fill="#c9a227" stroke="#fff" stroke-width="5"/><text x="48" y="531" font-size="32" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle">1</text>
-<circle cx="1262" cy="1010" r="27" fill="#c9a227" stroke="#fff" stroke-width="5"/><text x="1262" y="1011" font-size="32" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle">2</text>
-<circle cx="1262" cy="440" r="27" fill="#c9a227" stroke="#fff" stroke-width="5"/><text x="1262" y="441" font-size="32" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle">3</text>
-<g transform="translate(1520,90)"><circle r="44" fill="#fff" stroke="#0f5b3f" stroke-width="3"/><path d="M0,-33 L14,13 L0,4 L-14,13Z" fill="#0f5b3f"/><text y="32" font-size="21" font-weight="800" fill="#0f5b3f" text-anchor="middle">N</text></g>
-<text x="40" y="1075" font-size="20" fill="#5f6b65">* แผนผังโดยสังเขป ไม่ตามมาตราส่วน</text>
+<header><div class="ar">مدرسة سري فتنانوءصان</div><h1>แผนที่มาโรงเรียน</h1><p>ศูนย์การเรียนศิริพัฒนานุสรณ์ · ซอยกรุงเทพกรีฑา 7 แยก 1</p></header>
+<div class="map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1250" width="100%" font-family="Sarabun">
+<rect width="1500" height="1250" fill="#f4f6f2"/>
+<path d="M-20,720 L1520,720" fill="none" stroke="#a9d6ec" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-20,720 L1520,720" fill="none" stroke="#7fbcdb" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="18 14"/>
+<text x="760" y="722" transform="rotate(0 760 722)" font-size="24" font-weight="700" fill="#2f6f96" text-anchor="middle" dominant-baseline="middle" stroke="#a9d6ec" stroke-width="9" paint-order="stroke" stroke-linejoin="round">คลองลำสาลี</text>
+<path d="M1180,1000 L1180,120" fill="none" stroke="#9aa39e" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180,1000 L1180,120" fill="none" stroke="#ffffff" stroke-width="48" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180,330 L430,330 L430,420 L360,420" fill="none" stroke="#9aa39e" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180,330 L430,330 L430,420 L360,420" fill="none" stroke="#ffffff" stroke-width="48" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180,170 L700,170" fill="none" stroke="#b5bcb8" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180,170 L700,170" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-20,1000 L1180,1000" fill="none" stroke="#c9a227" stroke-width="100" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-20,1000 L1180,1000" fill="none" stroke="#fff3c4" stroke-width="90" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180,1000 C1300,1000 1380,900 1520,860" fill="none" stroke="#c9a227" stroke-width="90" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1180,1000 C1300,1000 1380,900 1520,860" fill="none" stroke="#fff3c4" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1205,1018 C1320,1040 1400,1090 1520,1120" fill="none" stroke="#b9b39c" stroke-width="66" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1205,1018 C1320,1040 1400,1090 1520,1120" fill="none" stroke="#ffffff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0,1000 L1130,1000" fill="none" stroke="#c9a227" stroke-width="3" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="28 24"/>
+<path d="M70,1000 L1180,1000 L1180,330 L430,330 L430,420 L365,420" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70,1000 L1180,1000 L1180,330 L430,330 L430,420 L365,420" fill="none" stroke="#0f8a5a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(260,1000) rotate(0)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(520,1000) rotate(0)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(780,1000) rotate(0)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(1010,1000) rotate(0)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(1180,880) rotate(-90)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(1180,560) rotate(-90)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(1000,330) rotate(180)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(760,330) rotate(180)"/>
+<path d="M-9,-10 L7,0 L-9,10" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(560,330) rotate(180)"/>
+<rect x="532.0" y="1054" width="236" height="42" rx="21" fill="#0f5b3f"/><text x="650" y="1076" font-size="23" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="middle">ประมาณ 1.5 กม.</text>
+<rect x="1002.0" y="539" width="116" height="42" rx="21" fill="#0f5b3f"/><text x="1060" y="561" font-size="23" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="middle">230 ม.</text>
+<rect x="712.0" y="374" width="116" height="42" rx="21" fill="#0f5b3f"/><text x="770" y="396" font-size="23" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="middle">700 ม.</text>
+<text x="330" y="1078" transform="rotate(0 330 1078)" font-size="38" font-weight="800" fill="#6b5410" text-anchor="middle" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">ถ.กรุงเทพกรีฑา</text>
+<text x="1242" y="560" transform="rotate(90 1242 560)" font-size="30" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">ซอยกรุงเทพกรีฑา 7</text>
+<text x="760" y="278" transform="rotate(0 760 278)" font-size="32" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">ซอยกรุงเทพกรีฑา 7 แยก 1</text>
+<text x="940" y="130" transform="rotate(0 940 130)" font-size="21" font-weight="700" fill="#6f7a74" text-anchor="middle" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">ซ.กรุงเทพกรีฑา 7 แยก 1-2</text>
+<text x="1380" y="825" transform="rotate(-20 1380 825)" font-size="24" font-weight="800" fill="#6b5410" text-anchor="middle" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">ถ.ศรีนครินทร์-ร่มเกล้า</text>
+<text x="1390" y="1150" transform="rotate(18 1390 1150)" font-size="22" font-weight="700" fill="#6f7a74" text-anchor="middle" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">ไปเดอะพาร์ค ➜</text>
+<g transform="translate(70,1000)"><circle r="34" fill="#f2c500" stroke="#fff" stroke-width="6"/><text y="2" font-size="30" text-anchor="middle" dominant-baseline="middle">🚝</text></g>
+<text x="40" y="905" transform="rotate(0 40 905)" font-size="24" font-weight="800" fill="#5c4a00" text-anchor="start" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">จุดเริ่ม: แยกศรีนครินทร์</text>
+<text x="40" y="940" transform="rotate(0 40 940)" font-size="20" font-weight="600" fill="#5c4a00" text-anchor="start" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">สถานีรถไฟฟ้าศรีกรีฑา (สายสีเหลือง)</text>
+<g transform="translate(1080,1075)"><circle r="22" fill="#fff" stroke="#5f6b65" stroke-width="3"/><text y="1" font-size="22" text-anchor="middle" dominant-baseline="middle">⛽</text></g>
+<text x="1080" y="1122" transform="rotate(0 1080 1122)" font-size="21" font-weight="800" fill="#3d4a43" text-anchor="middle" dominant-baseline="middle" stroke="#f4f6f2" stroke-width="9" paint-order="stroke" stroke-linejoin="round">ปั๊ม PTT</text>
+<rect x="950" y="380" width="190" height="100" rx="16" fill="#fdf1e3" stroke="#e0a458" stroke-width="3"/>
+<text x="1045" y="430" transform="rotate(0 1045 430)" font-size="30" font-weight="800" fill="#8a4b0f" text-anchor="middle" dominant-baseline="middle" stroke="#fdf1e3" stroke-width="9" paint-order="stroke" stroke-linejoin="round">🛒 ตลาด</text>
+<rect x="60" y="230" width="300" height="330" rx="24" fill="#0f5b3f"/>
+<g transform="translate(210.0,360)"><path d="M0,0 C-12,-26 -38,-42 -38,-74 A38,38 0 1 1 38,-74 C38,-42 12,-26 0,0Z" fill="#c0392b" stroke="#fff" stroke-width="5"/><circle cy="-74" r="22" fill="#fff"/><text y="-71" font-size="28" text-anchor="middle" dominant-baseline="middle">🏫</text></g>
+<text x="210.0" y="410" font-size="29" font-weight="800" fill="#fff" text-anchor="middle">ศูนย์การเรียน</text><text x="210.0" y="448" font-size="29" font-weight="800" fill="#fff" text-anchor="middle">ศิริพัฒนานุสรณ์</text><text x="210.0" y="494" font-size="21" fill="#f6edd0" text-anchor="middle">ปลายทาง · 111/1</text>
+<rect x="80" y="580" width="270" height="92" rx="16" fill="#eef2fb" stroke="#4a6aa8" stroke-width="3"/>
+<text x="215" y="614" font-size="24" font-weight="800" fill="#2c4677" text-anchor="middle" dominant-baseline="middle">🏫 โรงเรียนกันซุล</text><text x="215" y="648" font-size="18" fill="#2c4677" text-anchor="middle" dominant-baseline="middle">ศูนย์พัฒนาเด็กก่อนวัยเรียน</text>
+<circle cx="160" cy="1075" r="30" fill="#c9a227" stroke="#fff" stroke-width="5"/><text x="160" y="1076" font-size="34" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle">1</text>
+<circle cx="1240" cy="1060" r="30" fill="#c9a227" stroke="#fff" stroke-width="5"/><text x="1240" y="1061" font-size="34" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle">2</text>
+<circle cx="1240" cy="280" r="30" fill="#c9a227" stroke="#fff" stroke-width="5"/><text x="1240" y="281" font-size="34" font-weight="800" fill="#0a3f2c" text-anchor="middle" dominant-baseline="middle">3</text>
+<g transform="translate(1425,80)"><circle r="44" fill="#fff" stroke="#0f5b3f" stroke-width="3"/><path d="M0,-33 L14,13 L0,4 L-14,13Z" fill="#0f5b3f"/><text y="32" font-size="21" font-weight="800" fill="#0f5b3f" text-anchor="middle">N</text></g>
+<text x="40" y="1222" font-size="20" fill="#6f7a74">* แผนผังโดยสังเขป ไม่ตามมาตราส่วน</text>
 </svg></div>
-<div class="info">
-  <div class="card">
-    <h2>🚗 เส้นทางจากแยกศรีนครินทร์</h2>
-    <ol>
-      <li><b class="n">1</b><div>จากแยกศรีนครินทร์ (สถานีศรีกรีฑา) เข้า <b>ถนนกรุงเทพกรีฑา</b> มุ่งหน้าทางเดอะพาร์ค<small>ตรงไปประมาณ 1.5 กม. ผ่านปั๊ม PTT</small></div></li>
-      <li><b class="n">2</b><div><b style="white-space:nowrap">เลี้ยวซ้ายเข้าซอยกรุงเทพกรีฑา 7</b><small>ตรงไปประมาณ 230 ม.</small></div></li>
-      <li><b class="n">3</b><div><b>เลี้ยวซ้ายเข้าซอยกรุงเทพกรีฑา 7 แยก 1</b> (หัวมุมมีตลาด) ตรงไปจนสุดทาง ถึงโรงเรียน 🏫 (ติดกับโรงเรียนกันซุล)<small>ประมาณ 700 ม. · รวมทั้งหมดราว 2.4 กม.</small></div></li>
-    </ol>
-  </div>
-  <div class="card tr">
-    <h2>🚝 รถสาธารณะ</h2>
-    <p><span class="ic">🟡</span><b>รถไฟฟ้าสายสีเหลือง สถานีศรีกรีฑา</b><br><small>ลงที่สถานีนี้ แล้วต่อแท็กซี่หรือวินมอเตอร์ไซค์ตามเส้นทางสีเขียว</small></p>
-    <p><span class="ic">🚌</span><b>ป้ายรถเมล์บนถนนกรุงเทพกรีฑา</b><br><small>ดูตำแหน่งป้ายได้จากสัญลักษณ์ 🚌 บนแผนที่</small></p>
-  </div>
-  <div class="card qr">
-    
-<svg width="230" height="230" version="1.1" viewBox="0 0 31 31" xmlns="http://www.w3.org/2000/svg"><path d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM9,1H10V2H9zM11,1H12V2H11zM13,1H14V2H13zM14,1H15V2H14zM15,1H16V2H15zM17,1H18V2H17zM18,1H19V2H18zM19,1H20V2H19zM23,1H24V2H23zM24,1H25V2H24zM25,1H26V2H25zM26,1H27V2H26zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM1,2H2V3H1zM7,2H8V3H7zM13,2H14V3H13zM15,2H16V3H15zM17,2H18V3H17zM20,2H21V3H20zM23,2H24V3H23zM29,2H30V3H29zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM10,3H11V4H10zM15,3H16V4H15zM17,3H18V4H17zM18,3H19V4H18zM20,3H21V4H20zM21,3H22V4H21zM23,3H24V4H23zM25,3H26V4H25zM26,3H27V4H26zM27,3H28V4H27zM29,3H30V4H29zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM9,4H10V5H9zM11,4H12V5H11zM12,4H13V5H12zM14,4H15V5H14zM15,4H16V5H15zM16,4H17V5H16zM17,4H18V5H17zM23,4H24V5H23zM25,4H26V5H25zM26,4H27V5H26zM27,4H28V5H27zM29,4H30V5H29zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM9,5H10V6H9zM10,5H11V6H10zM14,5H15V6H14zM17,5H18V6H17zM18,5H19V6H18zM19,5H20V6H19zM23,5H24V6H23zM25,5H26V6H25zM26,5H27V6H26zM27,5H28V6H27zM29,5H30V6H29zM1,6H2V7H1zM7,6H8V7H7zM9,6H10V7H9zM10,6H11V7H10zM12,6H13V7H12zM13,6H14V7H13zM15,6H16V7H15zM17,6H18V7H17zM18,6H19V7H18zM20,6H21V7H20zM21,6H22V7H21zM23,6H24V7H23zM29,6H30V7H29zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM24,7H25V8H24zM25,7H26V8H25zM26,7H27V8H26zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM9,8H10V9H9zM10,8H11V9H10zM12,8H13V9H12zM15,8H16V9H15zM18,8H19V9H18zM19,8H20V9H19zM20,8H21V9H20zM21,8H22V9H21zM1,9H2V10H1zM5,9H6V10H5zM7,9H8V10H7zM8,9H9V10H8zM9,9H10V10H9zM11,9H12V10H11zM12,9H13V10H12zM17,9H18V10H17zM18,9H19V10H18zM19,9H20V10H19zM21,9H22V10H21zM22,9H23V10H22zM23,9H24V10H23zM24,9H25V10H24zM25,9H26V10H25zM26,9H27V10H26zM29,9H30V10H29zM1,10H2V11H1zM4,10H5V11H4zM12,10H13V11H12zM14,10H15V11H14zM15,10H16V11H15zM16,10H17V11H16zM17,10H18V11H17zM21,10H22V11H21zM23,10H24V11H23zM25,10H26V11H25zM26,10H27V11H26zM27,10H28V11H27zM28,10H29V11H28zM29,10H30V11H29zM4,11H5V12H4zM6,11H7V12H6zM7,11H8V12H7zM8,11H9V12H8zM9,11H10V12H9zM11,11H12V12H11zM14,11H15V12H14zM15,11H16V12H15zM16,11H17V12H16zM18,11H19V12H18zM19,11H20V12H19zM21,11H22V12H21zM25,11H26V12H25zM29,11H30V12H29zM1,12H2V13H1zM3,12H4V13H3zM11,12H12V13H11zM12,12H13V13H12zM13,12H14V13H13zM16,12H17V13H16zM18,12H19V13H18zM20,12H21V13H20zM21,12H22V13H21zM22,12H23V13H22zM24,12H25V13H24zM26,12H27V13H26zM28,12H29V13H28zM29,12H30V13H29zM1,13H2V14H1zM7,13H8V14H7zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM14,13H15V14H14zM18,13H19V14H18zM19,13H20V14H19zM21,13H22V14H21zM22,13H23V14H22zM24,13H25V14H24zM28,13H29V14H28zM3,14H4V15H3zM4,14H5V15H4zM5,14H6V15H5zM6,14H7V15H6zM9,14H10V15H9zM11,14H12V15H11zM14,14H15V15H14zM16,14H17V15H16zM17,14H18V15H17zM23,14H24V15H23zM24,14H25V15H24zM25,14H26V15H25zM26,14H27V15H26zM27,14H28V15H27zM28,14H29V15H28zM29,14H30V15H29zM2,15H3V16H2zM3,15H4V16H3zM5,15H6V16H5zM6,15H7V16H6zM7,15H8V16H7zM9,15H10V16H9zM12,15H13V16H12zM13,15H14V16H13zM14,15H15V16H14zM15,15H16V16H15zM16,15H17V16H16zM17,15H18V16H17zM21,15H22V16H21zM22,15H23V16H22zM23,15H24V16H23zM24,15H25V16H24zM26,15H27V16H26zM27,15H28V16H27zM29,15H30V16H29zM1,16H2V17H1zM2,16H3V17H2zM3,16H4V17H3zM5,16H6V17H5zM9,16H10V17H9zM13,16H14V17H13zM15,16H16V17H15zM16,16H17V17H16zM18,16H19V17H18zM19,16H20V17H19zM20,16H21V17H20zM21,16H22V17H21zM23,16H24V17H23zM24,16H25V17H24zM28,16H29V17H28zM29,16H30V17H29zM2,17H3V18H2zM4,17H5V18H4zM6,17H7V18H6zM7,17H8V18H7zM8,17H9V18H8zM12,17H13V18H12zM15,17H16V18H15zM16,17H17V18H16zM18,17H19V18H18zM21,17H22V18H21zM22,17H23V18H22zM24,17H25V18H24zM28,17H29V18H28zM1,18H2V19H1zM4,18H5V19H4zM8,18H9V19H8zM10,18H11V19H10zM12,18H13V19H12zM17,18H18V19H17zM19,18H20V19H19zM22,18H23V19H22zM23,18H24V19H23zM24,18H25V19H24zM25,18H26V19H25zM26,18H27V19H26zM28,18H29V19H28zM29,18H30V19H29zM3,19H4V20H3zM5,19H6V20H5zM6,19H7V20H6zM7,19H8V20H7zM8,19H9V20H8zM9,19H10V20H9zM10,19H11V20H10zM12,19H13V20H12zM16,19H17V20H16zM17,19H18V20H17zM19,19H20V20H19zM21,19H22V20H21zM22,19H23V20H22zM23,19H24V20H23zM27,19H28V20H27zM29,19H30V20H29zM3,20H4V21H3zM10,20H11V21H10zM11,20H12V21H11zM13,20H14V21H13zM16,20H17V21H16zM18,20H19V21H18zM20,20H21V21H20zM21,20H22V21H21zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM28,20H29V21H28zM29,20H30V21H29zM1,21H2V22H1zM2,21H3V22H2zM4,21H5V22H4zM6,21H7V22H6zM7,21H8V22H7zM8,21H9V22H8zM9,21H10V22H9zM10,21H11V22H10zM11,21H12V22H11zM12,21H13V22H12zM13,21H14V22H13zM14,21H15V22H14zM15,21H16V22H15zM20,21H21V22H20zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM25,21H26V22H25zM26,21H27V22H26zM29,21H30V22H29zM9,22H10V23H9zM11,22H12V23H11zM12,22H13V23H12zM13,22H14V23H13zM15,22H16V23H15zM17,22H18V23H17zM20,22H21V23H20zM21,22H22V23H21zM25,22H26V23H25zM29,22H30V23H29zM1,23H2V24H1zM2,23H3V24H2zM3,23H4V24H3zM4,23H5V24H4zM5,23H6V24H5zM6,23H7V24H6zM7,23H8V24H7zM9,23H10V24H9zM10,23H11V24H10zM12,23H13V24H12zM14,23H15V24H14zM15,23H16V24H15zM16,23H17V24H16zM20,23H21V24H20zM21,23H22V24H21zM23,23H24V24H23zM25,23H26V24H25zM26,23H27V24H26zM27,23H28V24H27zM29,23H30V24H29zM1,24H2V25H1zM7,24H8V25H7zM10,24H11V25H10zM12,24H13V25H12zM13,24H14V25H13zM14,24H15V25H14zM16,24H17V25H16zM18,24H19V25H18zM20,24H21V25H20zM21,24H22V25H21zM25,24H26V25H25zM29,24H30V25H29zM1,25H2V26H1zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM7,25H8V26H7zM9,25H10V26H9zM10,25H11V26H10zM11,25H12V26H11zM13,25H14V26H13zM14,25H15V26H14zM16,25H17V26H16zM20,25H21V26H20zM21,25H22V26H21zM22,25H23V26H22zM23,25H24V26H23zM24,25H25V26H24zM25,25H26V26H25zM26,25H27V26H26zM29,25H30V26H29zM1,26H2V27H1zM3,26H4V27H3zM4,26H5V27H4zM5,26H6V27H5zM7,26H8V27H7zM11,26H12V27H11zM15,26H16V27H15zM16,26H17V27H16zM17,26H18V27H17zM18,26H19V27H18zM19,26H20V27H19zM20,26H21V27H20zM22,26H23V27H22zM29,26H30V27H29zM1,27H2V28H1zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM7,27H8V28H7zM10,27H11V28H10zM13,27H14V28H13zM16,27H17V28H16zM19,27H20V28H19zM20,27H21V28H20zM21,27H22V28H21zM26,27H27V28H26zM27,27H28V28H27zM28,27H29V28H28zM29,27H30V28H29zM1,28H2V29H1zM7,28H8V29H7zM10,28H11V29H10zM13,28H14V29H13zM17,28H18V29H17zM18,28H19V29H18zM21,28H22V29H21zM22,28H23V29H22zM23,28H24V29H23zM26,28H27V29H26zM28,28H29V29H28zM29,28H30V29H29zM1,29H2V30H1zM2,29H3V30H2zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM6,29H7V30H6zM7,29H8V30H7zM9,29H10V30H9zM12,29H13V30H12zM17,29H18V30H17zM20,29H21V30H20zM21,29H22V30H21zM24,29H25V30H24zM26,29H27V30H26zM28,29H29V30H28z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg>
-    <p>สแกนเพื่อนำทาง<br>ด้วย Google Maps</p>
-  </div>
+<div class="steps">
+  <div class="st"><b class="n">1</b><p>จาก<b>แยกศรีนครินทร์</b> เข้า <b>ถ.กรุงเทพกรีฑา</b> มุ่งหน้าเดอะพาร์ค<small>ตรงไปประมาณ 1.5 กม.</small></p></div>
+  <div class="st"><b class="n">2</b><p>เลยปั๊ม PTT <b>เลี้ยวซ้ายเข้าซอยกรุงเทพกรีฑา 7</b><small>ข้ามคลอง ตรงไปประมาณ 230 ม.</small></p></div>
+  <div class="st"><b class="n">3</b><p>หัวมุมตลาด <b>เลี้ยวซ้ายเข้าแยก 1</b> ตรงไปจนสุดซอย<small>ประมาณ 700 ม. ถึงโรงเรียน 🏫</small></p></div>
 </div>
-<footer><span><b>📍</b> 111/1 กรุงเทพกรีฑา 7 แยก 1 แขวงหัวหมาก เขตบางกะปิ กรุงเทพฯ 10240</span><span><b>📞</b> 096 237 7030 · <b>LINE</b> @siripn</span></footer>
+<div class="bottom">
+  <div class="qr">
+<svg width="250" height="250" version="1.1" viewBox="0 0 31 31" xmlns="http://www.w3.org/2000/svg"><path d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM9,1H10V2H9zM11,1H12V2H11zM13,1H14V2H13zM14,1H15V2H14zM15,1H16V2H15zM17,1H18V2H17zM18,1H19V2H18zM19,1H20V2H19zM23,1H24V2H23zM24,1H25V2H24zM25,1H26V2H25zM26,1H27V2H26zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM1,2H2V3H1zM7,2H8V3H7zM13,2H14V3H13zM15,2H16V3H15zM17,2H18V3H17zM20,2H21V3H20zM23,2H24V3H23zM29,2H30V3H29zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM10,3H11V4H10zM15,3H16V4H15zM17,3H18V4H17zM18,3H19V4H18zM20,3H21V4H20zM21,3H22V4H21zM23,3H24V4H23zM25,3H26V4H25zM26,3H27V4H26zM27,3H28V4H27zM29,3H30V4H29zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM9,4H10V5H9zM11,4H12V5H11zM12,4H13V5H12zM14,4H15V5H14zM15,4H16V5H15zM16,4H17V5H16zM17,4H18V5H17zM23,4H24V5H23zM25,4H26V5H25zM26,4H27V5H26zM27,4H28V5H27zM29,4H30V5H29zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM9,5H10V6H9zM10,5H11V6H10zM14,5H15V6H14zM17,5H18V6H17zM18,5H19V6H18zM19,5H20V6H19zM23,5H24V6H23zM25,5H26V6H25zM26,5H27V6H26zM27,5H28V6H27zM29,5H30V6H29zM1,6H2V7H1zM7,6H8V7H7zM9,6H10V7H9zM10,6H11V7H10zM12,6H13V7H12zM13,6H14V7H13zM15,6H16V7H15zM17,6H18V7H17zM18,6H19V7H18zM20,6H21V7H20zM21,6H22V7H21zM23,6H24V7H23zM29,6H30V7H29zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM24,7H25V8H24zM25,7H26V8H25zM26,7H27V8H26zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM9,8H10V9H9zM10,8H11V9H10zM12,8H13V9H12zM15,8H16V9H15zM18,8H19V9H18zM19,8H20V9H19zM20,8H21V9H20zM21,8H22V9H21zM1,9H2V10H1zM5,9H6V10H5zM7,9H8V10H7zM8,9H9V10H8zM9,9H10V10H9zM11,9H12V10H11zM12,9H13V10H12zM17,9H18V10H17zM18,9H19V10H18zM19,9H20V10H19zM21,9H22V10H21zM22,9H23V10H22zM23,9H24V10H23zM24,9H25V10H24zM25,9H26V10H25zM26,9H27V10H26zM29,9H30V10H29zM1,10H2V11H1zM4,10H5V11H4zM12,10H13V11H12zM14,10H15V11H14zM15,10H16V11H15zM16,10H17V11H16zM17,10H18V11H17zM21,10H22V11H21zM23,10H24V11H23zM25,10H26V11H25zM26,10H27V11H26zM27,10H28V11H27zM28,10H29V11H28zM29,10H30V11H29zM4,11H5V12H4zM6,11H7V12H6zM7,11H8V12H7zM8,11H9V12H8zM9,11H10V12H9zM11,11H12V12H11zM14,11H15V12H14zM15,11H16V12H15zM16,11H17V12H16zM18,11H19V12H18zM19,11H20V12H19zM21,11H22V12H21zM25,11H26V12H25zM29,11H30V12H29zM1,12H2V13H1zM3,12H4V13H3zM11,12H12V13H11zM12,12H13V13H12zM13,12H14V13H13zM16,12H17V13H16zM18,12H19V13H18zM20,12H21V13H20zM21,12H22V13H21zM22,12H23V13H22zM24,12H25V13H24zM26,12H27V13H26zM28,12H29V13H28zM29,12H30V13H29zM1,13H2V14H1zM7,13H8V14H7zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM14,13H15V14H14zM18,13H19V14H18zM19,13H20V14H19zM21,13H22V14H21zM22,13H23V14H22zM24,13H25V14H24zM28,13H29V14H28zM3,14H4V15H3zM4,14H5V15H4zM5,14H6V15H5zM6,14H7V15H6zM9,14H10V15H9zM11,14H12V15H11zM14,14H15V15H14zM16,14H17V15H16zM17,14H18V15H17zM23,14H24V15H23zM24,14H25V15H24zM25,14H26V15H25zM26,14H27V15H26zM27,14H28V15H27zM28,14H29V15H28zM29,14H30V15H29zM2,15H3V16H2zM3,15H4V16H3zM5,15H6V16H5zM6,15H7V16H6zM7,15H8V16H7zM9,15H10V16H9zM12,15H13V16H12zM13,15H14V16H13zM14,15H15V16H14zM15,15H16V16H15zM16,15H17V16H16zM17,15H18V16H17zM21,15H22V16H21zM22,15H23V16H22zM23,15H24V16H23zM24,15H25V16H24zM26,15H27V16H26zM27,15H28V16H27zM29,15H30V16H29zM1,16H2V17H1zM2,16H3V17H2zM3,16H4V17H3zM5,16H6V17H5zM9,16H10V17H9zM13,16H14V17H13zM15,16H16V17H15zM16,16H17V17H16zM18,16H19V17H18zM19,16H20V17H19zM20,16H21V17H20zM21,16H22V17H21zM23,16H24V17H23zM24,16H25V17H24zM28,16H29V17H28zM29,16H30V17H29zM2,17H3V18H2zM4,17H5V18H4zM6,17H7V18H6zM7,17H8V18H7zM8,17H9V18H8zM12,17H13V18H12zM15,17H16V18H15zM16,17H17V18H16zM18,17H19V18H18zM21,17H22V18H21zM22,17H23V18H22zM24,17H25V18H24zM28,17H29V18H28zM1,18H2V19H1zM4,18H5V19H4zM8,18H9V19H8zM10,18H11V19H10zM12,18H13V19H12zM17,18H18V19H17zM19,18H20V19H19zM22,18H23V19H22zM23,18H24V19H23zM24,18H25V19H24zM25,18H26V19H25zM26,18H27V19H26zM28,18H29V19H28zM29,18H30V19H29zM3,19H4V20H3zM5,19H6V20H5zM6,19H7V20H6zM7,19H8V20H7zM8,19H9V20H8zM9,19H10V20H9zM10,19H11V20H10zM12,19H13V20H12zM16,19H17V20H16zM17,19H18V20H17zM19,19H20V20H19zM21,19H22V20H21zM22,19H23V20H22zM23,19H24V20H23zM27,19H28V20H27zM29,19H30V20H29zM3,20H4V21H3zM10,20H11V21H10zM11,20H12V21H11zM13,20H14V21H13zM16,20H17V21H16zM18,20H19V21H18zM20,20H21V21H20zM21,20H22V21H21zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM28,20H29V21H28zM29,20H30V21H29zM1,21H2V22H1zM2,21H3V22H2zM4,21H5V22H4zM6,21H7V22H6zM7,21H8V22H7zM8,21H9V22H8zM9,21H10V22H9zM10,21H11V22H10zM11,21H12V22H11zM12,21H13V22H12zM13,21H14V22H13zM14,21H15V22H14zM15,21H16V22H15zM20,21H21V22H20zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM25,21H26V22H25zM26,21H27V22H26zM29,21H30V22H29zM9,22H10V23H9zM11,22H12V23H11zM12,22H13V23H12zM13,22H14V23H13zM15,22H16V23H15zM17,22H18V23H17zM20,22H21V23H20zM21,22H22V23H21zM25,22H26V23H25zM29,22H30V23H29zM1,23H2V24H1zM2,23H3V24H2zM3,23H4V24H3zM4,23H5V24H4zM5,23H6V24H5zM6,23H7V24H6zM7,23H8V24H7zM9,23H10V24H9zM10,23H11V24H10zM12,23H13V24H12zM14,23H15V24H14zM15,23H16V24H15zM16,23H17V24H16zM20,23H21V24H20zM21,23H22V24H21zM23,23H24V24H23zM25,23H26V24H25zM26,23H27V24H26zM27,23H28V24H27zM29,23H30V24H29zM1,24H2V25H1zM7,24H8V25H7zM10,24H11V25H10zM12,24H13V25H12zM13,24H14V25H13zM14,24H15V25H14zM16,24H17V25H16zM18,24H19V25H18zM20,24H21V25H20zM21,24H22V25H21zM25,24H26V25H25zM29,24H30V25H29zM1,25H2V26H1zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM7,25H8V26H7zM9,25H10V26H9zM10,25H11V26H10zM11,25H12V26H11zM13,25H14V26H13zM14,25H15V26H14zM16,25H17V26H16zM20,25H21V26H20zM21,25H22V26H21zM22,25H23V26H22zM23,25H24V26H23zM24,25H25V26H24zM25,25H26V26H25zM26,25H27V26H26zM29,25H30V26H29zM1,26H2V27H1zM3,26H4V27H3zM4,26H5V27H4zM5,26H6V27H5zM7,26H8V27H7zM11,26H12V27H11zM15,26H16V27H15zM16,26H17V27H16zM17,26H18V27H17zM18,26H19V27H18zM19,26H20V27H19zM20,26H21V27H20zM22,26H23V27H22zM29,26H30V27H29zM1,27H2V28H1zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM7,27H8V28H7zM10,27H11V28H10zM13,27H14V28H13zM16,27H17V28H16zM19,27H20V28H19zM20,27H21V28H20zM21,27H22V28H21zM26,27H27V28H26zM27,27H28V28H27zM28,27H29V28H28zM29,27H30V28H29zM1,28H2V29H1zM7,28H8V29H7zM10,28H11V29H10zM13,28H14V29H13zM17,28H18V29H17zM18,28H19V29H18zM21,28H22V29H21zM22,28H23V29H22zM23,28H24V29H23zM26,28H27V29H26zM28,28H29V29H28zM29,28H30V29H29zM1,29H2V30H1zM2,29H3V30H2zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM6,29H7V30H6zM7,29H8V30H7zM9,29H10V30H9zM12,29H13V30H12zM17,29H18V30H17zM20,29H21V30H20zM21,29H22V30H21zM24,29H25V30H24zM26,29H27V30H26zM28,29H29V30H28z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg></div>
+  <div><h2>📍 111/1 ซอยกรุงเทพกรีฑา 7 แยก 1</h2>
+  <p>แขวงหัวหมาก เขตบางกะปิ กรุงเทพฯ 10240</p>
+  <p>📞 <b>096 237 7030</b> · LINE <b>@siripn</b></p>
+  <span class="scan">สแกน QR เพื่อนำทางด้วย Google Maps</span></div>
+</div>
 </body></html>
